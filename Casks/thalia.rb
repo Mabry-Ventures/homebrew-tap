@@ -1,6 +1,6 @@
 cask "thalia" do
-  version "0.8.9"
-  sha256 "04c1275315f26d6409c76c9f8605e6a04f23e40f1812d59938a85730b1d4ec49"
+  version "0.8.9.1"
+  sha256 "761be1b34fd1749156e5eed2e2426bf29c8b24f197a49fc129deb633862440b1"
 
   url "https://usethalia.com/download/Thalia-#{version}.dmg"
   name "Thalia"
